@@ -1,0 +1,37 @@
+{
+  "name": "mrd-smoothscroller",
+  "version": "1.1.0",
+  "description": "A lightweight and highly customizable JavaScript library for smooth scrolling with support for mouse wheel, trackpad, and keyboard navigation",
+  "main": "mrd-smoothscroller.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/monsieurdd/mrD-SmoothScroller.git"
+  },
+  "keywords": [
+    "smooth-scroll",
+    "scrolling",
+    "animation",
+    "easing",
+    "navigation",
+    "ux",
+    "ui",
+    "javascript",
+    "library"
+  ],
+  "author": "Carl Durocher (www.carldurocher.com)",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/monsieurdd/mrD-SmoothScroller/issues"
+  },
+  "homepage": "https://github.com/monsieurdd/mrD-SmoothScroller#readme",
+  "files": [
+    "mrd-smoothscroller.js",
+    "mrd-smoothscroller.src.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "jsdelivr": "mrd-smoothscroller.js"
+}
