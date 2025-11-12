@@ -23,11 +23,55 @@ To get started with SmoothScroll.js, follow these steps:
    <script src="https://cdn.jsdelivr.net/gh/monsieurdd/mrD-SmoothScroller@latest/mrd-smoothscroller.js"></script>
    
 
-   
-2. **Include custom attributes if you need to change the smoothness **:
+
+2. **Include custom attributes if you need to change the smoothness**:
    ```html
    <body data-scroll-duration="1000"
       data-scroll-deceleration="0.96"
       data-scroll-sensitivity="0.05"
       data-scroll-isScrolling="false"
       data-scroll-velocity="0">
+   ```
+
+3. **Customize the behavior** by modifying the data attributes:
+   - `data-scroll-duration`: Animation duration in milliseconds (default: 800)
+   - `data-scroll-deceleration`: Velocity deceleration factor 0-1 (default: 0.93)
+   - `data-scroll-sensitivity`: Scroll sensitivity multiplier (default: 0.05)
+   - `data-scroll-isScrolling`: Initial scrolling state (default: false)
+   - `data-scroll-velocity`: Initial velocity (default: 0)
+
+## Keyboard Support:
+
+The library supports the following keyboard shortcuts:
+- **Arrow Up/Down**: Scroll up or down by 40 pixels
+- **Page Up/Down**: Scroll by one viewport height
+- **Home**: Scroll to the top of the page
+- **End**: Scroll to the bottom of the page
+
+## Browser Compatibility:
+
+This library includes polyfills for `requestAnimationFrame` and `cancelAnimationFrame`, ensuring compatibility with:
+- Chrome (all versions)
+- Firefox (all versions)
+- Safari (all versions)
+- Edge (all versions)
+- Internet Explorer 9+
+
+## Development:
+
+The project includes both minified and source versions:
+- `mrd-smoothscroller.js` - Minified production version
+- `mrd-smoothscroller.src.js` - Unminified source with full documentation
+
+## License:
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## Credits:
+
+Created by Carl Durocher - [www.carldurocher.com](https://www.carldurocher.com)
+
+## Version History:
+
+- **1.1.0**: Added Home/End key support, improved documentation, added source version
+- **1.0.3**: Initial public release
